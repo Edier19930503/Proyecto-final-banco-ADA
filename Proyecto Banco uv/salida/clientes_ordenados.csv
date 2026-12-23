@@ -1,0 +1,52 @@
+﻿id,documento,nombres,apellidos,telefono,correo
+8,107,Camila Andrea,Garcia Lopez,3007,cliente8@ejemplo.com
+3,102,Carlos Alberto,Garcia Lopez,3002,cliente3@ejemplo.com
+6,105,Daniela,Garcia Lopez,3005,cliente6@ejemplo.com
+5,104,Juan David,Garcia Lopez,3004,cliente5@ejemplo.com
+4,103,Laura Sofia,Garcia Lopez,3003,cliente4@ejemplo.com
+7,106,Luis Fernando,Garcia Lopez,3006,cliente7@ejemplo.com
+2,101,Maria Fernanda,Garcia Lopez,3001,cliente2@ejemplo.com
+9,108,Sebastian,Garcia Lopez,3008,cliente9@ejemplo.com
+10,109,Valentina,Garcia Lopez,3009,cliente10@ejemplo.com
+41,140,Andres Felipe,Gonzalez Rojas,3040,cliente41@ejemplo.com
+48,147,Camila Andrea,Gonzalez Rojas,3047,cliente48@ejemplo.com
+43,142,Carlos Alberto,Gonzalez Rojas,3042,cliente43@ejemplo.com
+46,145,Daniela,Gonzalez Rojas,3045,cliente46@ejemplo.com
+45,144,Juan David,Gonzalez Rojas,3044,cliente45@ejemplo.com
+44,143,Laura Sofia,Gonzalez Rojas,3043,cliente44@ejemplo.com
+47,146,Luis Fernando,Gonzalez Rojas,3046,cliente47@ejemplo.com
+42,141,Maria Fernanda,Gonzalez Rojas,3041,cliente42@ejemplo.com
+49,148,Sebastian,Gonzalez Rojas,3048,cliente49@ejemplo.com
+50,149,Valentina,Gonzalez Rojas,3049,cliente50@ejemplo.com
+31,130,Andres Felipe,Hernandez Diaz,3030,cliente31@ejemplo.com
+38,137,Camila Andrea,Hernandez Diaz,3037,cliente38@ejemplo.com
+33,132,Carlos Alberto,Hernandez Diaz,3032,cliente33@ejemplo.com
+36,135,Daniela,Hernandez Diaz,3035,cliente36@ejemplo.com
+35,134,Juan David,Hernandez Diaz,3034,cliente35@ejemplo.com
+34,133,Laura Sofia,Hernandez Diaz,3033,cliente34@ejemplo.com
+37,136,Luis Fernando,Hernandez Diaz,3036,cliente37@ejemplo.com
+32,131,Maria Fernanda,Hernandez Diaz,3031,cliente32@ejemplo.com
+39,138,Sebastian,Hernandez Diaz,3038,cliente39@ejemplo.com
+40,139,Valentina,Hernandez Diaz,3039,cliente40@ejemplo.com
+1,100,Edier Genaro,Ibarguen Valencia,3000,cliente1@ejemplo.com
+21,120,Andres Felipe,Martinez Torres,3020,cliente21@ejemplo.com
+28,127,Camila Andrea,Martinez Torres,3027,cliente28@ejemplo.com
+23,122,Carlos Alberto,Martinez Torres,3022,cliente23@ejemplo.com
+26,125,Daniela,Martinez Torres,3025,cliente26@ejemplo.com
+25,124,Juan David,Martinez Torres,3024,cliente25@ejemplo.com
+24,123,Laura Sofia,Martinez Torres,3023,cliente24@ejemplo.com
+27,126,Luis Fernando,Martinez Torres,3026,cliente27@ejemplo.com
+22,121,Maria Fernanda,Martinez Torres,3021,cliente22@ejemplo.com
+29,128,Sebastian,Martinez Torres,3028,cliente29@ejemplo.com
+30,129,Valentina,Martinez Torres,3029,cliente30@ejemplo.com
+151,150,Sol Lozano,Pretel,3221,solfran@hotmail.com
+11,110,Andres Felipe,Rodriguez Perez,3010,cliente11@ejemplo.com
+18,117,Camila Andrea,Rodriguez Perez,3017,cliente18@ejemplo.com
+13,112,Carlos Alberto,Rodriguez Perez,3012,cliente13@ejemplo.com
+16,115,Daniela,Rodriguez Perez,3015,cliente16@ejemplo.com
+15,114,Juan David,Rodriguez Perez,3014,cliente15@ejemplo.com
+14,113,Laura Sofia,Rodriguez Perez,3013,cliente14@ejemplo.com
+17,116,Luis Fernando,Rodriguez Perez,3016,cliente17@ejemplo.com
+12,111,Maria Fernanda,Rodriguez Perez,3011,cliente12@ejemplo.com
+19,118,Sebastian,Rodriguez Perez,3018,cliente19@ejemplo.com
+20,119,Valentina,Rodriguez Perez,3019,cliente20@ejemplo.com
